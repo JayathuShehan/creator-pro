@@ -1,0 +1,13 @@
+{
+  "name": "creator-pro",
+  "owner": {
+    "name": "JayathuShehan"
+  },
+  "plugins": [
+    {
+      "name": "creator-pro",
+      "source": "./",
+      "description": "Router + 9 skills for short-form content: strategy, ideas, hooks, scripts, leads, analytics, video production, distribution and websites."
+    }
+  ]
+}

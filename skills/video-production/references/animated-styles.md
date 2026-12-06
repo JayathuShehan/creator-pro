@@ -32,7 +32,7 @@ Best for: money/business/history stories ("How a spy got inside a $3B company", 
 **One-prompt pipeline (what the user expects)**
 
 The user gives a topic or a finished script. You return a finished video:
-1. **Script** (if not given). Use `script-storytelling` with a documentary voice: open on the most dramatic moment, then rewind ("It all started…"), re-hook every 20–25 s, and close on an ironic twist.
+1. **Script** (if not given). Use `script-storytelling` with a documentary voice and the **modern story arc**: drop in mid-story at 70/100, spike to 90 by about 5 s, then peak → release → peak roughly every 8–10 s. Write the intensity map first. Don't spend the best number in the hook and then retell the story in order: that's the old arc with a hook on top, and it feels flat (this was our v1). Instead, open a loop in the first 10 s ("and that's not even the crazy part") and pay it off with a bigger number or twist late in the video, then snap back and end on a question that loops.
 2. **Scene list.** Split the script into one scene per sentence or idea. Give each a setting, characters with pose and expression, any on-screen document or number, a camera move and SFX.
 3. **Build the scenes** from a reusable character rig and background set, so episode 2 is cheap.
 4. **Voice-over** (see voice-over.md), then time each scene to its line.
@@ -47,6 +47,7 @@ The user gives a topic or a finished script. You return a finished video:
 - **Preview before the full render:** make a contact sheet of every scene at 0.6 s and at about 70% of its length. That's where layout bugs show up, such as icons covering words or props floating in odd places.
 - **Easing overshoot crashes the canvas:** `outBack` returns tiny negative values at t=0, and `arc()` throws on a negative radius. Clamp radii to ≥ 0.
 - **Captions:** take the words from the script but the timings from whisper. Whisper rewrites numbers ("10 ,000", "$41"), so when the word counts differ, spread the timings by character position. Put a 2–3 word kinetic title at the top and word-timed captions in the lower band, with numbers and keywords highlighted.
+- **Make the peaks hit:** give each beat an `fx` list (`flash`, `shake`, `burst`, `punch` zoom) synced to the exact word from the whisper timings, with an impact/hit SFX on the same frame. Big numbers count up and then slam (scale 1.25 → 1) with coin or confetti rain. A solid accent-colour card with one big line works for the "not even the crazy part" tease. Keep gaps between lines at about 0.2 s and use a 6% push-in. Quiet beats (setup, silence) stay plain so the peaks feel bigger.
 - **Loudness:** SFX peaks keep linear loudnorm about 1 LU under target. Put a gentle compressor and limiter before the two-pass loudnorm to land on −14 LUFS.
 
 **Packaging the pipeline itself as a lead magnet:** the promo for this style is a classic comment-keyword funnel. Show the results first (views on a days-old channel), demo the 3 steps (open Claude, add the skill, give a script), then: "Want the skill? Comment AI and I'll DM you the link". See `leads-conversion`.

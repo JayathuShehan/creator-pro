@@ -43,6 +43,7 @@ Run skills in this order and pass each output into the next. Show the user a one
 |---|---|
 | "Make me a reel/TikTok/Short about X" | `format-ideation` (angle + format) → `hook-writing` → `script-storytelling` → `video-production` (shot list) → `social-distribution` |
 | "Turn my script/topic into an animated documentary" or "an animated explainer" | `script-storytelling` (skip if a script is given) → `video-production` (animated-styles recipe: scenes → voice-over → edit → render) → `social-distribution`. Deliver a finished video, not just a plan |
+| "Make a historical mystery / history documentary video" | `format-ideation` (10 ideas with evidence status, if no topic) → `script-storytelling` (mystery structure + evidence log) → `video-production` (animated-styles, or `historical-mystery-animator` if installed) → `social-distribution` |
 | "Plan my content for the month" | `content-strategy` → `format-ideation` (fill the grid) → `hook-writing` (hooks for the first week) |
 | "Why isn't my content working?" | `content-analytics` (if data) → `content-strategy` (positioning/bullseye fixes) → `hook-writing` |
 | "Launch a lead magnet" | `leads-conversion` (magnet + CTA) → `website-building` (opt-in page) → `script-storytelling` (promo video) → `social-distribution` |
@@ -64,4 +65,4 @@ Tell the user in one line which skill(s) you used, then deliver the output. Fini
 
 ## Specialist skills (use if present in the session)
 
-For deeper production work, these optional skills can take over a stage: `short-form-video-script`, `youtube-long-form`, `youtube-seo`, `thumbnail-design`, `motion-effects`, `svg-animation`, `kinetic-typography`, `chart-animation`, `explainer-video`, `sound-effects`. Only call one if it appears in the available skills list.
+For deeper production work, these optional skills can take over a stage: `short-form-video-script`, `youtube-long-form`, `youtube-seo`, `thumbnail-design`, `motion-effects`, `svg-animation`, `kinetic-typography`, `chart-animation`, `explainer-video`, `sound-effects`, `historical-mystery-animator`. Only call one if it appears in the available skills list.

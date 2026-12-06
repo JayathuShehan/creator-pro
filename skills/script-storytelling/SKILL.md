@@ -33,7 +33,7 @@ Output scripts in this labeled format. Under each block, add a short `[VISUAL: �
 
 ## Retention principles
 
-- **Modern story arc:** don't start at zero. Open at 70/100 intensity (drop them mid-story). Spike to 90 within 5–10 s with a contrast, contrarian statement or shocking stat. Then repeat peak → release → peak. Stack mini-climaxes instead of one big one.
+- **Modern story arc:** don't start at zero. Open at 70/100 intensity (drop them mid-story). Spike to 90 within 5–10 s with a contrast, contrarian statement or shocking stat. Then repeat peak → release → peak. Stack mini-climaxes instead of one big one. Before drafting, write an **intensity map**: one row per beat with its second mark and a 0–100 score. If any stretch over about 10 s stays under 70, or the biggest peak is a number the hook already gave away, fix the map first. A hook that spends the best number then rewinds into a chronological retelling is still the traditional arc. Hold back a bigger number or twist ("and that's not even the crazy part") and pay it off late.
 - **Re-hooks (the hourglass):** viewers have about 25 s of attention. A re-hook flips the hourglass. Name the interesting thing they're holding, then transition smoothly to a second interesting thing.
 - **Three loop types:** *hook loop* (opens curiosity in 0–5 s), *intensifier loop* (doubles the intrigue and pulls them through about 15 s), *re-hook loop* (reopens curiosity midway as interest fades).
 - **Anticipation loading:** open a question, then add tension (examples, proof, subplots) before the reveal. After the reveal, open the next loop.
@@ -74,7 +74,7 @@ Tell the user which level their draft is at and what gets it to the next one.
 
 - [ ] Topic is clear in line 1. Lock-in zone confirms it with proof, contrast or a named framework.
 - [ ] One core contrarian take, backed by concrete evidence
-- [ ] A peak within 10 s, and a re-hook about every 20–25 s
+- [ ] A peak within 10 s, and a re-hook about every 20–25 s (short form: a peak every 8–10 s). The intensity map never drops under 70 for long, and the biggest peak lands late, not in the middle
 - [ ] At least two aha moments, front-loaded
 - [ ] No sentence drifts off the main thread
 - [ ] No jargon without a double tap or anchor term

@@ -39,4 +39,14 @@ The user gives a topic or a finished script. You return a finished video:
 5. **Edit:** captions, SFX, music bed, loudness at −14 LUFS. Render 9:16 for Shorts/Reels, or 16:9 for long-form YouTube documentaries.
 6. **Deliver** the video, a contact sheet, plus a title, thumbnail brief and captions (`social-distribution`).
 
+**Build notes (tested end to end: 51 s, 11 scenes, about 5 minutes to render locally)**
+- **Facts first.** Write the sources and every number as a comment at the top of the story file before animating, and check each one. Draw real people as generic cartoons, not likenesses. Mention brands by name but don't draw their logos.
+- **Story file:** a list of `(voice line, scene name, [(sfx, offset)])`. A build script generates TTS per line, gets word timings with faster-whisper, lays out the timeline (about 0.3 s between beats, 1.3 s at the end) and mixes VO + SFX + a ducked music bed into `timeline.json` + `mix.wav`.
+- **Renderer:** one HTML canvas page. A character rig takes pose angles and an expression, a few background sets are reused across scenes, and `window.seek(t)` draws any frame. Add a slow push-in (about 3.5%) per scene and a 0.2 s crossfade between scenes.
+- **Capture:** Playwright with `channel="chrome"` uses the installed Chrome, so there's no browser download. For each frame, call `seek(t)` then `canvas.toDataURL('image/jpeg')` and pipe the bytes to `ffmpeg -f image2pipe -c:v mjpeg`.
+- **Preview before the full render:** make a contact sheet of every scene at 0.6 s and at about 70% of its length. That's where layout bugs show up, such as icons covering words or props floating in odd places.
+- **Easing overshoot crashes the canvas:** `outBack` returns tiny negative values at t=0, and `arc()` throws on a negative radius. Clamp radii to ≥ 0.
+- **Captions:** take the words from the script but the timings from whisper. Whisper rewrites numbers ("10 ,000", "$41"), so when the word counts differ, spread the timings by character position. Put a 2–3 word kinetic title at the top and word-timed captions in the lower band, with numbers and keywords highlighted.
+- **Loudness:** SFX peaks keep linear loudnorm about 1 LU under target. Put a gentle compressor and limiter before the two-pass loudnorm to land on −14 LUFS.
+
 **Packaging the pipeline itself as a lead magnet:** the promo for this style is a classic comment-keyword funnel. Show the results first (views on a days-old channel), demo the 3 steps (open Claude, add the skill, give a script), then: "Want the skill? Comment AI and I'll DM you the link". See `leads-conversion`.

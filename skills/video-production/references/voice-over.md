@@ -45,6 +45,15 @@ A deep, slow trailer narrator was rejected as wrong for this format. **Default t
 - **Generate each beat's full line as ONE clip** (not sentence by sentence) for the storyteller style. Short fragments like "No men." and "Your phone." came out as nonsense on all 4 tries when generated alone. As one line they're clear, and the flow sounds natural. Split caption timing by text length.
 - **Speed and sound in post:** whole-line generation already runs at ~255 wpm, so only rubberband `tempo=1.04:formant=preserved` is needed (×1.18 overshot to 302 wpm and blurred words), highpass 90 Hz, +3 dB at 3.5 kHz, a little reverb (0.03), compressor (threshold −26 dB, ratio 4), then two-pass loudnorm to −14 LUFS with LRA 4.
 
+## 3b. Premium path: ElevenLabs (when the user asks for the best voice)
+
+- Check credits first, and get a cost estimate before generating. A 60 s script costs about 1,000 credits per take on eleven_v4. Make 2 takes and pick one.
+- Pick a library narrator that fits the brief (for example "deep cinematic documentary"). Never clone a real creator's voice.
+- **Generate the whole script as ONE take**, one beat per line with an emotion tag in square brackets ([intrigued], [leaning in], [stunned], [playful]). Per-line takes lose the natural flow between lines.
+- Keep the take's pacing. Transcribe it with word timestamps, find where each beat starts (align script words to the transcript words with difflib), and time the scenes from the take. Don't cut it into clips with new gaps.
+- Anchor hits and scene events to **words** ("@billion"), not fixed seconds, so swapping the voice never breaks sync.
+- Pick between takes on long pauses (silencedetect) and on whether every word was read. Then mix as usual: light compression, a ducked music bed, and loudness at −14 LUFS.
+
 ## 4. Chatterbox failure modes (always QA)
 
 - **Check every take with whisper.** Trim trailing babble at the end of the last expected word +0.12 s. Retry bad takes with a new seed (up to 4 tries) and keep the best.

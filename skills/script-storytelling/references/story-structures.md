@@ -23,6 +23,13 @@ Show the finished result first → rewind to the start → key decisions and tur
 ## 7. Episode of a series
 A consistent series opener ("Best Viral Formats, episode 4") → one self-contained idea → the same closing line each episode. Repeatable topic + format + visual layout.
 
+## 8. Historical mystery / true-story investigation
+Hook (a verified striking fact or question, at frame zero) → context (when, where, who, why it matters) → investigation (clues in order) → **pivot** (a documented discovery or contradiction) → explanations (credible theories, given time in proportion to their evidence) → payoff (answer as far as the evidence allows, and say plainly what's still unknown).
+- Layer the modern arc on top: the pivot and each new clue are your peaks, so don't let context run past about 10 s.
+- **Evidence labels:** tag every claim as *documented*, *credible interpretation*, *disputed* or *unknown*. Never invent quotes, dialogue, motives or eyewitness details. Never present a debunked theory as equal to strong evidence. Mark reconstructions on screen ("illustrative reconstruction").
+- Treat tragedies and affected communities with respect: no graphic imagery and no fake suspense.
+- Long form: chapters with headings outside the narration. The long cut must add evidence, not stretch the short one.
+
 ## Blank fill-in template
 
 ```

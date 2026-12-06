@@ -50,4 +50,18 @@ The user gives a topic or a finished script. You return a finished video:
 - **Make the peaks hit:** give each beat an `fx` list (`flash`, `shake`, `burst`, `punch` zoom) synced to the exact word from the whisper timings, with an impact/hit SFX on the same frame. Big numbers count up and then slam (scale 1.25 → 1) with coin or confetti rain. A solid accent-colour card with one big line works for the "not even the crazy part" tease. Keep gaps between lines at about 0.2 s and use a 6% push-in. Quiet beats (setup, silence) stay plain so the peaks feel bigger.
 - **Loudness:** SFX peaks keep linear loudnorm about 1 LU under target. Put a gentle compressor and limiter before the two-pass loudnorm to land on −14 LUFS.
 
+## Direction pass (do this for every animated video, before the full render)
+
+The same idea in the same tool looks cheap when it's only *described* and premium when it's *directed*. Write these 7 lines into the story file, then build to them:
+
+1. **Look and palette:** one background family, one accent, one highlight colour, one line weight. Name the style in a sentence.
+2. **The one moment, and when it hits:** for each beat, the single hit and the exact word it lands on (from the whisper timings).
+3. **Anticipation → release → settle:** before every hit, a 0.2–0.25 s wind-up (the camera pulls back about 3%, the number shrinks to 0.9). Then the hit (flash, shake, SFX). Then a damped overshoot back to rest, never a hard stop.
+4. **Smear frames, animated on twos:** for the 2 frames of the fastest motion, draw a stretched copy (scaleY about 1.45) with fading ghost copies or speed lines behind it. Hold character and particle drawings for 2 frames (`t = floor(t*15)/15` at 30 fps). Keep camera moves and captions smooth: only the drawings step.
+5. **Where the eye goes, and the empty space:** one focal point per frame. When the hit lands, fade the supporting elements (labels, counters, charts) to 15–40% so the payoff owns the frame. Leave the danger zones empty.
+6. **A perfect loop:** rebuild the opening composition in the last frame (same character, pose and background) so the replay looks seamless and adds rewatches. Make the last line hand off to the first ("…would you have eaten it?" → "This man just paid…").
+7. **What to avoid:** write an explicit "don't" list per video, for example: dim muddy blobs, round generic particles, everything easing at the same speed, more than one focal point, text over faces, motion with no sound, or a hit with no wind-up.
+
+Check it with a peek sheet: frames at hit −0.15 s, +0.03 s and +0.25 s for each peak, plus the first and last frames side by side to check the loop.
+
 **Packaging the pipeline itself as a lead magnet:** the promo for this style is a classic comment-keyword funnel. Show the results first (views on a days-old channel), demo the 3 steps (open Claude, add the skill, give a script), then: "Want the skill? Comment AI and I'll DM you the link". See `leads-conversion`.

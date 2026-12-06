@@ -52,6 +52,8 @@ A deep, slow trailer narrator was rejected as wrong for this format. **Default t
 - **Generate the whole script as ONE take**, one beat per line with an emotion tag in square brackets ([intrigued], [leaning in], [stunned], [playful]). Per-line takes lose the natural flow between lines.
 - Keep the take's pacing. Transcribe it with word timestamps, find where each beat starts (align script words to the transcript words with difflib), and time the scenes from the take. Don't cut it into clips with new gaps.
 - Anchor hits and scene events to **words** ("@billion"), not fixed seconds, so swapping the voice never breaks sync.
+- **Blind-test before switching engines.** Render the same video with each voice, label the files A/B at random, save the answer key unopened, and let the user pick. In our test the user chose ElevenLabs over local Chatterbox (4 GB GPU, Kokoro voice prompt). Use local voices for drafts and timing tests, and ElevenLabs for finals.
+- When trimming local takes, trim by silence, not at whisper's last matched word. Number words ("forty one dollars" → "$41") don't match, and the cut clips the end of the line.
 - Pick between takes on long pauses (silencedetect) and on whether every word was read. Then mix as usual: light compression, a ducked music bed, and loudness at −14 LUFS.
 
 ## 4. Chatterbox failure modes (always QA)

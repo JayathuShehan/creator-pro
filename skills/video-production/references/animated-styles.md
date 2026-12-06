@@ -29,6 +29,8 @@ Best for: money/business/history stories ("How a spy got inside a $3B company", 
 - Documentary inserts between character shots: paper documents, money figures ("$3B", "$294M"), charts, news headlines, maps, with slow push-ins.
 - Thumbnails: one cartoon face showing an extreme emotion, plus a 2–4 word money/conflict caption ("ONE ZIPPER: $2 TRILLION").
 
+**Intake (ask once, together):** starting point (ideas / topic / script / voice-over), target duration, aspect ratio (9:16, 16:9, 1:1) and short, long or both. Don't assume short means vertical. If the user uploads a voice-over, keep its timing: never trim, speed up or regenerate it without asking.
+
 **One-prompt pipeline (what the user expects)**
 
 The user gives a topic or a finished script. You return a finished video:
@@ -40,6 +42,8 @@ The user gives a topic or a finished script. You return a finished video:
 6. **Deliver** the video, a contact sheet, plus a title, thumbnail brief and captions (`social-distribution`).
 
 **Build notes (tested end to end: 51 s, 11 scenes, about 5 minutes to render locally)**
+- **Evidence log** (true stories): a table in the story file with columns claim | source | status (documented / interpretation / disputed / unknown) | what it means for the visuals. Facts recalled from memory count as *unverified* until checked, and say so to the user.
+- **Shot plan before code:** for each shot, list the start/end seconds, the narration line, the setting and date, the characters and costumes, the action, the shot size (wide, medium, close-up, insert, map), the camera move, overlays, SFX and the evidence status. Vary shot sizes and don't run a slideshow of the same zoom.
 - **Facts first.** Write the sources and every number as a comment at the top of the story file before animating, and check each one. Draw real people as generic cartoons, not likenesses. Mention brands by name but don't draw their logos.
 - **Story file:** a list of `(voice line, scene name, [(sfx, offset)])`. A build script generates TTS per line, gets word timings with faster-whisper, lays out the timeline (about 0.3 s between beats, 1.3 s at the end) and mixes VO + SFX + a ducked music bed into `timeline.json` + `mix.wav`.
 - **Renderer:** one HTML canvas page. A character rig takes pose angles and an expression, a few background sets are reused across scenes, and `window.seek(t)` draws any frame. Add a slow push-in (about 3.5%) per scene and a 0.2 s crossfade between scenes.
@@ -47,6 +51,9 @@ The user gives a topic or a finished script. You return a finished video:
 - **Preview before the full render:** make a contact sheet of every scene at 0.6 s and at about 70% of its length. That's where layout bugs show up, such as icons covering words or props floating in odd places.
 - **Easing overshoot crashes the canvas:** `outBack` returns tiny negative values at t=0, and `arc()` throws on a negative radius. Clamp radii to ≥ 0.
 - **Captions:** take the words from the script but the timings from whisper. Whisper rewrites numbers ("10 ,000", "$41"), so when the word counts differ, spread the timings by character position. Put a 2–3 word kinetic title at the top and word-timed captions in the lower band, with numbers and keywords highlighted.
+- **Cutout character bible:** about 7 heads tall with a slightly big head; a dark brown outline (never pure black) with round joins; one base fill plus ONE hard-edged shadow tone per part (no gradients on characters); heavy brows carry the emotion; each character gets a unique silhouette (hat, build, signature colour) and period-correct costume. Idle motion stays on: breathing (torso scale 1 ± 1.2%), blinks of 0.14 s every 3–4 s, and a glance plus brow raise when an overlay appears. Characters barely move, so the camera and overlays carry the energy.
+- **Changing aspect ratio means recomposing every shot,** not stretching or cropping it. Keep 5% safe margins plus the Shorts UI zones. Long videos render in chunks with continuous frame numbers, then get joined.
+- **No whisper?** Fall back to pause-based alignment (`ffmpeg silencedetect` with one script paragraph per pause-separated sentence), then check the boundaries by hand.
 - **Make the peaks hit:** give each beat an `fx` list (`flash`, `shake`, `burst`, `punch` zoom) synced to the exact word from the whisper timings, with an impact/hit SFX on the same frame. Big numbers count up and then slam (scale 1.25 → 1) with coin or confetti rain. A solid accent-colour card with one big line works for the "not even the crazy part" tease. Keep gaps between lines at about 0.2 s and use a 6% push-in. Quiet beats (setup, silence) stay plain so the peaks feel bigger.
 - **Loudness:** SFX peaks keep linear loudnorm about 1 LU under target. Put a gentle compressor and limiter before the two-pass loudnorm to land on −14 LUFS.
 
@@ -61,6 +68,8 @@ The same idea in the same tool looks cheap when it's only *described* and premiu
 5. **Where the eye goes, and the empty space:** one focal point per frame. When the hit lands, fade the supporting elements (labels, counters, charts) to 15–40% so the payoff owns the frame. Leave the danger zones empty.
 6. **A perfect loop:** rebuild the opening composition in the last frame (same character, pose and background) so the replay looks seamless and adds rewatches. Make the last line hand off to the first ("…would you have eaten it?" → "This man just paid…").
 7. **What to avoid:** write an explicit "don't" list per video, for example: dim muddy blobs, round generic particles, everything easing at the same speed, more than one focal point, text over faces, motion with no sound, or a hit with no wind-up.
+
+Final check before delivery: run `ffprobe` (resolution, fps, duration, audio present, and audio length within one frame of the video), and `blackdetect` / `freezedetect` for accidental black or frozen spans. Never deliver a silent preview as the finished video.
 
 Check it with a peek sheet: frames at hit −0.15 s, +0.03 s and +0.25 s for each peak, plus the first and last frames side by side to check the loop.
 

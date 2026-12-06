@@ -77,7 +77,7 @@ Process: style reference (ask for 1–3 images or a frame) → shot list with du
 
 For AI-generated video, the Blender + MCP workflow lets you block the camera and character motion as a 3D scene, render it, then use it as a motion reference in a video model. Suggest it when precise camera control matters.
 
-If specialist skills exist in the session (`motion-effects`, `svg-animation`, `kinetic-typography`, `chart-animation`, `explainer-video`, `short-form-video`), hand the matching piece to them.
+If specialist skills exist in the session (`motion-effects`, `svg-animation`, `kinetic-typography`, `chart-animation`, `explainer-video`, `short-form-video`, `historical-mystery-animator`), hand the matching piece to them. For a history or mystery documentary in 2D cutout style, `historical-mystery-animator` brings a Cairo character rig, period sets and evidence labels.
 
 ## 6. Editing for retention (review pass)
 

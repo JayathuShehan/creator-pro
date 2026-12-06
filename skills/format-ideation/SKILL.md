@@ -39,7 +39,7 @@ Output this as a table: brick | reference | keep/improve | new version for the u
 
 ## Format library
 
-**Storytelling formats:** challenge · scenario/hypothetical · hero's journey · live client breakdown · personal epiphany · social show (episodic series) · **animated documentary** (faceless cartoon retelling of a true money, business or history story; a fast-rising trend, so pair it with `video-production` → animated-styles)
+**Storytelling formats:** challenge · scenario/hypothetical · hero's journey · live client breakdown · personal epiphany · social show (episodic series) · **animated documentary** (faceless cartoon retelling of a true money, business or history story; a fast-rising trend, so pair it with `video-production` → animated-styles) · **historical mystery** (ghost ships, lost expeditions, ancient engineering, manuscripts; pitch each idea with its evidence status, whether solved, partly solved, disputed or unresolved, plus 2–3 moments that animate well)
 
 **Formats for "boring" or service businesses:**
 - Case-study project (walk through a finished job)

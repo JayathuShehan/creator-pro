@@ -23,9 +23,9 @@ Read the request and match it to one or more intents:
 | Hooks | hook, opening line, first 3 seconds, title text, text on screen, scroll-stopper, views stuck low | `hook-writing` |
 | Scripts & story | script, story, rewrite my script, long YouTube video script, retention, people drop off, make it less boring | `script-storytelling` |
 | Leads & sales | CTA, lead magnet, "comment X", emails, sales, views but no money, trust, authority, funnel | `leads-conversion` |
-| Analysis | stats, CSV, analytics, why did it flop, what's working, audit, competitor breakdown, retention chart, power words | `content-analytics` |
+| Analysis | stats, CSV, analytics, why did it flop, what's working, audit, competitor breakdown, retention chart or CSV, why do people stop watching, power words | `content-analytics` |
 | Production & editing | edit, captions, subtitles, cut silences, vertical, sound effects, B-roll, safe zones, animation, motion graphics, effects | `video-production` |
-| Publishing | caption, hashtags, LinkedIn post, X thread, YouTube title, post everywhere, schedule, repurpose | `social-distribution` |
+| Publishing | caption, hashtags, LinkedIn post, X thread, YouTube title, thumbnail text, what should I call this, CTR is low, post everywhere, schedule, repurpose | `social-distribution` |
 | Website | website, landing page, opt-in page, link in bio, portfolio, dashboard UI, color palette, web animation | `website-building` |
 
 **Tie-breakers**

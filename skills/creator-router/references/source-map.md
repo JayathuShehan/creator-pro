@@ -14,4 +14,6 @@ These skills were distilled from about 170 short-form creator tutorials (transcr
 | social-distribution | Platform-native captions, per-platform posting times, trial reels, 48-hour scoreboard, reposting winners, LinkedIn 10-3-1 method |
 | website-building | 2 mood colors + 1 accent palette rule, interactive web effects (particle scatter, blueprint reveal, gravity, exploded view, jelly scroll, page road, flavor spin, photo tunnel, spiral gallery, letter portal), glass dashboard UI (React + Tailwind + Framer Motion + lucide) |
 
+Later additions also drew on the open-source [youtube-agent-skill](https://github.com/Jakeschincariol/youtube-agent-skill) by Jake Schincariol (MIT): the 15-second long-form opening, hook failure modes, title + thumbnail packaging rules and the retention leak types. The scripts here are separate implementations.
+
 Skipped as not teachable or out of scope: personal clips, pure course or program promos, paid-product announcements and app-cloning promos.

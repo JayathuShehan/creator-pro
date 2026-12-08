@@ -14,10 +14,23 @@ One clip, native on every app. Never paste the same caption everywhere. Each pla
 | Instagram Reels | Hook-first caption line, 2–4 short lines of value, CTA keyword, 3–5 targeted hashtags. Consider a **trial reel** (shown to non-followers first). Pick a cover frame with readable title text. |
 | TikTok | Short caption that extends the hook, 3–5 niche hashtags, keyword-rich (TikTok search). |
 | YouTube Shorts | A title (≤ 60 chars, curiosity + keyword). The description's first line repeats the promise. |
-| YouTube long form | A title and thumbnail designed as a unit, a description with chapters. Packaging is half the game. |
+| YouTube long form | A title and thumbnail designed as a unit (see below), a description with chapters. Packaging is half the game. |
 | LinkedIn | Use the **10-3-1 method**: ≤ 10 words per line, emotional words in threes ("stressed, broken and burnt out"), end with one punchy quotable line. Hook in the first 2 lines before "see more". |
 | X | The first line is the hook. A thread for frameworks (1 idea per post), a single post for takes. |
 | Email | One high-value send weekly. The subject line uses the same desire/curiosity rules as hooks. |
+
+## YouTube title + thumbnail (one unit)
+
+The title and thumbnail are one pairing. Writing them separately is why packaging fails: the thumbnail repeats the title, and half the click surface says the same thing twice.
+
+- **Length:** keep titles ≤ 60 characters (desktop search cut) and put the subject in the first 40 (what the mobile feed shows). A desktop cut loses the tail; a mobile cut can lose the subject.
+- **Thumbnail text:** 3 words max (a fourth is a grey smear at feed size), and **different words from the title**: same promise, new information.
+- **Specific beats big:** a number, a name or a date beats every adjective. Swap hype words (insane, ultimate, crazy) for one of them.
+- **Caps:** two ALL-CAPS words is the ceiling before it reads as spam.
+- **Write 10, keep 2.** Put the titles in a temp file, one per line, and run `python3 scripts/titlecheck.py titles.txt --thumb "THREE WORDS"` from this skill's folder. Show the top 3 with their scores and the specific issue on each.
+- **Thumbnail brief for the winner:** the expression, the framing, the three words, and what the background does to hold contrast at feed size.
+- Never invent a number or result for a title. If one would help and you don't have it, ask.
+- End the package with the question: **ship it, or change it?**
 
 ## Workflow
 

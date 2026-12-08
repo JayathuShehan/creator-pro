@@ -84,4 +84,15 @@ Prefer *demonstrated* authority (results for others) over *owned* (results for y
 
 Context in line 1 · Lean/curiosity · Snapback or contrast · Specific number/name · Proof in line 2 · Spoken/text/visual aligned · Simple words · Matches the video's goal (views vs leads)
 
+**Weakest link wins.** A hook is as strong as its lowest item, not its average. A hook with seven 2s and one 0 is a broken hook: fix the 0 before polishing anything else. Never hand over just one hook; show the top two with their scores.
+
+## Long-form (YouTube) openings: the first 15 seconds
+
+On long form the hook is the first 15 seconds, and it has three jobs:
+1. **Confirm the click.** The first sentence pays off the title and thumbnail. Ignoring them is why viewers leave at 0:08.
+2. **Open a question** the viewer can't close without watching.
+3. **Prove the payoff exists.** Show the result, the artifact or the receipt within 20 seconds if you promised one.
+
+A hook that only does job 3 is a summary and leaks. Then go straight into the video: no channel intro, no "before we start", no subscribe ask. Those cause the 0:30 cliff.
+
 For reusable fill-in templates, see [references/hook-templates.md](references/hook-templates.md).

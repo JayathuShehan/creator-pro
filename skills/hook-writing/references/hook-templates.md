@@ -37,26 +37,4 @@ Fill the brackets. Then check each one against the scoring checklist in SKILL.md
 
 ## When each hook type fails
 
-Every formula has a way to backfire. Check the matching row before using one.
-
-| Hook type | Fails when |
-|---|---|
-| Statistic | The number is vague or unsourced. Say where it came from. |
-| Someone else's result | You can't name the person or channel, or the number is guessed. |
-| The mistake | The mistake isn't common, or the viewer can't check it in a second. |
-| Contrarian flip | No evidence follows within about 15 s. Then it's contrarian for its own sake. |
-| The reveal | The reveal comes late. A reveal at 8:00 is a drop-off at 1:00. |
-| Superlative ("the best…") | You don't name what it beat. |
-| The clock ("in 10 minutes") | The time isn't true. Overrunning it costs trust on the next video. |
-| I tried it | There's no real cost (time, money or risk), so there are no stakes. |
-| The question | It's your question, not the one viewers actually type or comment. |
-| Before and after | There's no visual. It doesn't work as a talking head. |
-| Teardown | Only one example. That's an anecdote. Say how many you pulled apart. |
-| Warning | The cost is small. Save warnings for real costs. |
-| List | The count is vague, or the items overlap. |
-| Receipt | You describe the proof instead of showing it. |
-| Insider | You don't actually have inside access. |
-| Impossible claim | Proof doesn't start within about 20 s. Then it reads as clickbait. |
-| Comparison | You never name the loser. With no loser it's an ad. |
-| Deadline | The date isn't real and checkable. This loses trust fastest. |
-| Direct address | It's too broad. "If you make videos" addresses nobody. |
+See [hook-formulas.md](hook-formulas.md). It has the shape, an example and the failure mode for every formula. Check the matching row before using one.

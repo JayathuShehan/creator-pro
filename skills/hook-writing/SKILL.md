@@ -13,9 +13,7 @@ A hook is three hooks at once: **spoken** (what is said), **text** (title text o
 2. **Write 5 spoken hook options** using the frameworks below and at least three different formulas from [references/hook-formulas.md](references/hook-formulas.md). Label the formula each one uses.
 3. **Run the scorer. Don't eyeball it.** Put one hook per line in a temp file and run `python3 scripts/hookscore.py hooks.txt` from this skill's folder (or `--hook "one line"`). It rates specificity, address, stakes, curiosity, contrast and brevity, and the verdict is weighted toward the weakest property. If every option scores WEAK, read each one's `weakest` line, rewrite, and score a second round. Treat the score as a filter for weak hooks, not a promise of views.
 4. **Keep the top 2 and show both with their score panels.** Never hand over a single hook. The runner-up becomes the title or thumbnail backup.
-5. **For those 2, write the matching title text and visual hook**, then check them against the scoring checklist below and say which one you'd pick and why.
-
-**Long-form YouTube hooks** (the first 15 s) have three jobs. Confirm the click by repeating the title's promise. Open a question the viewer can't close. Prove the payoff exists with a glimpse, a number or a character's reaction. If the payoff has a caveat, say it inside those 15 s so the hook never overpromises.
+5. **For those 2, write the matching title text and visual hook**, then check them against the scoring checklist below and say which one you'd pick and why. For long-form, also check the first-15-seconds rules further down.
 
 ## Core frameworks
 
@@ -87,7 +85,7 @@ Prefer *demonstrated* authority (results for others) over *owned* (results for y
 
 Context in line 1 · Lean/curiosity · Snapback or contrast · Specific number/name · Proof in line 2 · Spoken/text/visual aligned · Simple words · Matches the video's goal (views vs leads)
 
-**Weakest link wins.** A hook is as strong as its lowest item, not its average. A hook with seven 2s and one 0 is a broken hook: fix the 0 before polishing anything else. Never hand over just one hook; show the top two with their scores.
+**Weakest link wins.** A hook is as strong as its lowest item, not its average. A hook with seven 2s and one 0 is a broken hook: fix the 0 before polishing anything else. Never hand over just one hook; show the top two with their scores. This checklist is the human pass; `scripts/hookscore.py` is the mechanical pass, using the same weakest-link rule. Use both.
 
 ## Long-form (YouTube) openings: the first 15 seconds
 
@@ -96,8 +94,6 @@ On long form the hook is the first 15 seconds, and it has three jobs:
 2. **Open a question** the viewer can't close without watching.
 3. **Prove the payoff exists.** Show the result, the artifact or the receipt within 20 seconds if you promised one.
 
-A hook that only does job 3 is a summary and leaks. Then go straight into the video: no channel intro, no "before we start", no subscribe ask. Those cause the 0:30 cliff.
-
-This checklist is the human pass; `scripts/hookscore.py` is the mechanical pass. Use both.
+A hook that only does job 3 is a summary and leaks. If the payoff has a caveat (for example "survive, with an oxygen mask"), say it inside those 15 seconds so the hook never overpromises. Then go straight into the video: no channel intro, no "before we start", no subscribe ask. Those cause the 0:30 cliff.
 
 For reusable fill-in templates, see [references/hook-templates.md](references/hook-templates.md). For the formula catalogue (shape, example and failure mode for each), see [references/hook-formulas.md](references/hook-formulas.md).

@@ -11,8 +11,8 @@ The skills were distilled from about 170 short-form creator tutorials and refine
 | `creator-router` | Entry point: classifies the request and routes or chains the skills below |
 | `content-strategy` | Positioning, audience bullseye, content pillars, posting plans, platform choice |
 | `format-ideation` | Video ideas, formats, series, remixing outlier videos, the LEGO-brick breakdown |
-| `hook-writing` | Spoken, text and visual hooks; scoring; fixing low view ceilings |
-| `script-storytelling` | Retention-focused scripts: lock-in zone, re-hooks, loops, CTA; story formats |
+| `hook-writing` | Spoken, text and visual hooks; a runnable hook scorer; 21 hook formulas; fixing low view ceilings |
+| `script-storytelling` | Retention-focused scripts, short and long-form: voice profile, lock-in zone, re-hooks, chapters, CTA; a runtime estimator; story formats |
 | `leads-conversion` | CTAs, lead magnets, comment-keyword funnels, turning views into sales |
 | `content-analytics` | Benchmarks, retention charts, A vs B script comparison, power-word mining, audits |
 | `video-production` | Shot lists, 9:16 safe zones, captions, SFX, ffmpeg recipes, code-drawn animation, voice-over matching |
@@ -69,6 +69,13 @@ Build a landing page for my free "content calendar" lead magnet
 ```
 
 Or call a skill directly, for example `/hook-writing`.
+
+## Built-in script tools
+
+Two small Python scripts ship with the skills. They use only the standard library and never touch the network:
+
+- `skills/hook-writing/scripts/hookscore.py`: scores hooks on specificity, address, stakes, curiosity, contrast and brevity, with the verdict weighted toward the weakest property, and tags the hook formula. `python3 hookscore.py hooks.txt`
+- `skills/script-storytelling/scripts/runtime.py`: counts the spoken words in a labelled script and estimates runtime. `python3 runtime.py script.md --sections`
 
 ## Optional local tools
 

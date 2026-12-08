@@ -1,6 +1,6 @@
 ---
 name: script-storytelling
-description: Write, rewrite or review full short-form video scripts using retention-focused storytelling (lock-in zone, body blocks, re-hooks, loops, CTA). Use when the user asks for a script, a reel/TikTok/Short script, a story for a video, to make a script "less boring", to improve retention or watch time, or to review why a script loses viewers mid-video.
+description: Write, rewrite or review video scripts, short-form and long-form YouTube, using retention-focused storytelling (voice profile, scored hooks, lock-in zone, re-hooks, chapters, payoff, one CTA) with a runtime check. Use when the user asks for a script, a reel/TikTok/Short script, a long YouTube video script, a story for a video, to make a script "less boring", to improve retention or watch time, or to review why a script loses viewers mid-video.
 ---
 
 # Script & Storytelling
@@ -25,11 +25,33 @@ Output scripts in this labeled format. Under each block, add a short `[VISUAL: �
 
 ## Workflow
 
-1. Confirm the topic, ideal viewer, video goal (views, followers or leads), proof available, target length (default 45–75 s) and the creator's voice. If the user has past scripts, read them to match their cadence.
+0. **Voice gate.** Read the creator's voice profile first: `voice.md` or `creator-profile.md` in the project root, or `~/.claude/youtube/voice.md`. If none exists, read three of the creator's own scripts or transcripts. Infer who speaks (narrator, mascot, on-camera host), how they talk, the words they never use and the claims they won't make. Write that to `voice.md` and tell the user once. A script in the wrong voice is worse than no script, because someone has to read it out loud.
+1. Confirm the topic, ideal viewer, video goal (views, followers or leads), proof available, target length (default 45–75 s) and the creator's voice. If the user has past scripts, read them to match their cadence. **Never invent a number, result, quote or source.** If a figure would help and you don't have one, ask for it or write the line without it.
 2. **Find the core argument (lawyer method):** the one contrarian take this video argues, plus the best evidence for it (data, proof, specific examples). If you can't state the take in one sentence, stop and fix the angle first.
 3. **Choose a story lens.** List the obvious angles. Then ask: what's genuinely interesting to the creator here, and what seems obvious to them that most people miss? Gut check: will the viewer get value, and will this build trust in the creator's domain?
-4. Draft using the skeleton and the principles below.
-5. Run the **review checklist** and revise once before showing the user.
+4. **Hook:** write five and score them with `../hook-writing/scripts/hookscore.py` (see `hook-writing`). Keep the top two.
+5. Draft using the skeleton (or the long-form shape below) and the principles below.
+6. **Runtime check:** run `python3 scripts/runtime.py script.md` from this skill's folder. It counts only labelled spoken lines (`NARRATOR:`, `HOST:`…) and skips `[ON SCREEN: …]` notes. Fix the length before showing the script, not after the voice render.
+7. Run the **review checklist** and revise once before showing the user.
+
+## What to hand back
+
+- The top two hooks with their score panels, and one line naming the winning formula and why it fits this idea
+- The script, beat by beat, with an `[ON SCREEN: …]` (or `[VISUAL: …]`) note on every beat
+- The runtime estimate from `runtime.py` (default 150 wpm for long form; use the creator's measured pace if known)
+- A short "what changed" list when revising an existing script
+- The last line is always the gate: **ship it, or change it?** Nothing gets voiced, rendered or published until the creator answers.
+
+## Long-form YouTube (5–15 min)
+
+The skeleton stretches into chapters. These rules are what make a viewer finish:
+
+1. **The first 15 seconds are the whole job.** Confirm the click the title promised, open a question that only the ending answers, and prove that payoff exists.
+2. **The turn (0:15–0:45).** Say what the video will do in one sentence, then start doing it. No channel intro, no "before we get started", no subscribe pitch. Those cause the 0:30 cliff.
+3. **Chapters.** One idea per chapter, each with its own mini-hook and a re-hook about every 60–90 s. Announce chapters on screen (and out loud if that's the creator's style) and list them as YouTube chapters in the description.
+4. **Hold the biggest payoff for the end.** Plant it early ("hold that thought, we're coming back to it"), then name it out loud when you deliver it ("now, the one I promised").
+5. **The long cut adds evidence, not padding.** If it runs short, add a real fact or a twist per chapter. Never stretch lines.
+6. **One ask at the close.** Not three. Put other links (playlists, next video) on the end screen, not in the narration.
 
 ## Retention principles
 
@@ -80,6 +102,10 @@ Tell the user which level their draft is at and what gets it to the next one.
 - [ ] No jargon without a double tap or anchor term
 - [ ] Every block has a matching visual note
 - [ ] CTA offers a specific, fast "speed saver" lead magnet
-- [ ] Reads aloud naturally in the creator's voice. Cut any word that can go.
+- [ ] Reads aloud naturally in the creator's voice (checked against the voice profile). Cut any word that can go.
+- [ ] Hook scored with `hookscore.py`, and the top two shown
+- [ ] Runtime checked with `runtime.py` and within the target length
+- [ ] Every number traceable to a source in a facts note. Nothing invented.
+- [ ] One ask only
 
 To turn the script into a story-type video, see [references/story-structures.md](references/story-structures.md). For the fast, deadpan storyteller format (a kid narrator explaining an absurd world, fast and deadpan, ending on a looping twist), use the "Absurd-world storyteller" section there.

@@ -21,7 +21,7 @@ Read the request and match it to one or more intents:
 | Strategy & planning | "what should I post", content plan or calendar, pillars, niche, positioning, platform choice, grow my brand, posting frequency, hire a team | `content-strategy` |
 | Ideas & formats | out of ideas, video ideas, formats, series, remix or copy a viral video, white space, "for my boring business" | `format-ideation` |
 | Hooks | hook, opening line, first 3 seconds, title text, text on screen, scroll-stopper, views stuck low | `hook-writing` |
-| Scripts & story | script, story, rewrite my script, retention, people drop off, make it less boring | `script-storytelling` |
+| Scripts & story | script, story, rewrite my script, long YouTube video script, retention, people drop off, make it less boring | `script-storytelling` |
 | Leads & sales | CTA, lead magnet, "comment X", emails, sales, views but no money, trust, authority, funnel | `leads-conversion` |
 | Analysis | stats, CSV, analytics, why did it flop, what's working, audit, competitor breakdown, retention chart, power words | `content-analytics` |
 | Production & editing | edit, captions, subtitles, cut silences, vertical, sound effects, B-roll, safe zones, animation, motion graphics, effects | `video-production` |
@@ -44,6 +44,7 @@ Run skills in this order and pass each output into the next. Show the user a one
 | "Make me a reel/TikTok/Short about X" | `format-ideation` (angle + format) → `hook-writing` → `script-storytelling` → `video-production` (shot list) → `social-distribution` |
 | "Turn my script/topic into an animated documentary" or "an animated explainer" | `script-storytelling` (skip if a script is given) → `video-production` (animated-styles recipe: scenes → voice-over → edit → render) → `social-distribution`. Deliver a finished video, not just a plan |
 | "Make a historical mystery / history documentary video" | `format-ideation` (10 ideas with evidence status, if no topic) → `script-storytelling` (mystery structure + evidence log) → `video-production` (animated-styles, or `historical-mystery-animator` if installed) → `social-distribution` |
+| "Make a long YouTube video about X" | `format-ideation` (topic shortlist, if none given) → `hook-writing` (5 hooks, scored) → `script-storytelling` (long-form shape, runtime check, ship-it gate) → `video-production` (16:9) → `social-distribution` (title, chapters, description) |
 | "Plan my content for the month" | `content-strategy` → `format-ideation` (fill the grid) → `hook-writing` (hooks for the first week) |
 | "Why isn't my content working?" | `content-analytics` (if data) → `content-strategy` (positioning/bullseye fixes) → `hook-writing` |
 | "Launch a lead magnet" | `leads-conversion` (magnet + CTA) → `website-building` (opt-in page) → `script-storytelling` (promo video) → `social-distribution` |

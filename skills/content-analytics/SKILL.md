@@ -1,6 +1,6 @@
 ---
 name: content-analytics
-description: Analyze video performance data and scripts to find out why some videos win and others flop — metric benchmarks, retention charts, A vs B script comparison, hook/power-word mining, CTA analysis, competitor channel breakdowns and content audits. Use when the user shares video stats, a CSV export, a list of video links or transcripts, a retention chart, or asks "why did this flop", "what's working on my channel", "analyze my top videos" or "audit my content".
+description: Analyze video performance data and scripts to find out why some videos win and others flop — metric benchmarks, retention-curve diagnosis (opening leak, cliffs, slide, rewatch bumps), A vs B script comparison, hook/power-word mining, CTA analysis, competitor channel breakdowns and content audits. Use when the user shares video stats, a CSV export, a list of video links or transcripts, a retention chart or CSV, or asks "why do people stop watching", "why did this flop", "what's working on my channel", "analyze my top videos" or "audit my content".
 ---
 
 # Content Analytics
@@ -38,7 +38,13 @@ Importance for reach, from highest: skip rate/watch time > shares > likes > save
 3. **Power-word mining:** across top-performing transcripts, extract 1–3-word phrases that recur, weighted by performance and by how early they appear. Build a **power-word bank** per topic. Mine **word triggers** from comments and pain-point discussions too.
 4. **Hook/format database:** classify each top video's spoken, text and visual hook and its format. Output counts and averages by type.
 5. **CTA analysis:** list each CTA's attributes (keyword, magnet type, framing, placement). Compare leads per 1,000 views with and without each attribute. Use a simple significance test (e.g. Mann-Whitney or a t-test) when n allows, and say when it doesn't.
-6. **Retention hunting:** find spikes on the flat part of the curve. Report the timestamp, what was said or shown, and suggest it as a future hook.
+6. **Retention diagnosis:** run `python3 scripts/retention.py retention.csv --duration <seconds> --srt captions.srt` from this skill's folder (YouTube Studio: a video → Analytics → Engagement → audience retention → download; for other platforms, type the curve's points into a two-column CSV). It separates four problems with four different fixes:
+   - **Opening leak:** viewers lost in the first 3 s (videos ≤ 3 min) or 30 s (longer). Healthy is under 40 points for short form and under 25 for long form. The fix is always the hook (first line + first frame), never the edit.
+   - **Cliffs:** single steep drops. Each is a moment: a slow setup, a topic change with no signpost, an ad read. With `--srt` it prints the words spoken there, which makes the fix concrete.
+   - **Slide:** the steady bleed across the middle. That's pacing: cut, don't rewrite.
+   - **Bumps:** where the curve rises (rewatches). Report the timestamp and what was said or shown, and suggest it as a future hook.
+
+   Hand back **the single biggest leak and one change for it**, not a list of five; give the rest only if asked. If the opening is healthy and the middle is steady, say the video is fine and the problem is packaging or topic, and hand off to `social-distribution` (title + thumbnail) or `format-ideation`.
 7. **Content strategy audit:** topics, formats and script tactics ranked by performance, plus the bullseye placement of recent videos (too broad vs on-target).
 8. **Channel breakdown (competitor):** best topics, signature format and visual layout, identity labels used, delivery demeanor, posting cadence.
 

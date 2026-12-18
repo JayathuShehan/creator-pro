@@ -12,7 +12,7 @@ The skills were distilled from about 170 short-form creator tutorials and refine
 | `content-strategy` | Positioning, audience bullseye, content pillars, posting plans, platform choice |
 | `format-ideation` | Video ideas, formats, series, remixing outlier videos, the LEGO-brick breakdown |
 | `hook-writing` | Spoken, text and visual hooks; a runnable hook scorer; 21 hook formulas; fixing low view ceilings |
-| `script-storytelling` | Retention-focused scripts, short and long-form: voice profile, lock-in zone, re-hooks, chapters, CTA; a runtime estimator; story formats |
+| `script-storytelling` | Retention-focused scripts, short and long-form: voice profile, lock-in zone, re-hooks, chapters, CTA; a runtime estimator; story formats; interactive rules-horror series |
 | `leads-conversion` | CTAs, lead magnets, comment-keyword funnels, turning views into sales |
 | `content-analytics` | Benchmarks, retention charts, A vs B script comparison, power-word mining, audits |
 | `video-production` | Shot lists, 9:16 safe zones, captions, SFX, ffmpeg recipes, code-drawn animation, voice-over matching |
@@ -82,6 +82,10 @@ Four small Python scripts ship with the skills. They use only the standard libra
 ## Optional local tools
 
 `video-production` can render and edit video locally if these are installed: `ffmpeg`, Python with Pillow and numpy, `faster-whisper` (transcription and caption QA), and optionally Kokoro / Chatterbox TTS for voice-over. See `skills/video-production/references/voice-over.md`.
+
+## Credits
+
+The interactive horror format summarises and adapts [rules-horror-story-skill](https://github.com/viewgum/rules-horror-story-skill) by ViewGum ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)).
 
 ## License
 

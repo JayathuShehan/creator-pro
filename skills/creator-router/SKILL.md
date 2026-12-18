@@ -21,7 +21,7 @@ Read the request and match it to one or more intents:
 | Strategy & planning | "what should I post", content plan or calendar, pillars, niche, positioning, platform choice, grow my brand, posting frequency, hire a team | `content-strategy` |
 | Ideas & formats | out of ideas, video ideas, formats, series, remix or copy a viral video, white space, "for my boring business" | `format-ideation` |
 | Hooks | hook, opening line, first 3 seconds, title text, text on screen, scroll-stopper, views stuck low | `hook-writing` |
-| Scripts & story | script, story, rewrite my script, long YouTube video script, retention, people drop off, make it less boring | `script-storytelling` |
+| Scripts & story | script, story, rewrite my script, long YouTube video script, horror or "what would you do?" series, retention, people drop off, make it less boring | `script-storytelling` |
 | Leads & sales | CTA, lead magnet, "comment X", emails, sales, views but no money, trust, authority, funnel | `leads-conversion` |
 | Analysis | stats, CSV, analytics, why did it flop, what's working, audit, competitor breakdown, retention chart or CSV, why do people stop watching, power words | `content-analytics` |
 | Production & editing | edit, captions, subtitles, cut silences, vertical, sound effects, B-roll, safe zones, animation, motion graphics, effects | `video-production` |

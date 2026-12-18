@@ -1,6 +1,6 @@
 ---
 name: script-storytelling
-description: Write, rewrite or review video scripts, short-form and long-form YouTube, using retention-focused storytelling (voice profile, scored hooks, lock-in zone, re-hooks, chapters, payoff, one CTA) with a runtime check. Use when the user asks for a script, a reel/TikTok/Short script, a long YouTube video script, a story for a video, to make a script "less boring", to improve retention or watch time, or to review why a script loses viewers mid-video.
+description: Write, rewrite or review video scripts, short-form and long-form YouTube, using retention-focused storytelling (voice profile, scored hooks, lock-in zone, re-hooks, chapters, payoff, one CTA) with a runtime check. Use when the user asks for a script, a reel/TikTok/Short script, a long YouTube video script, a story for a video, to make a script "less boring", to improve retention or watch time, or to review why a script loses viewers mid-video. Also writes interactive rules-horror series (second-person horror Shorts where viewers choose what happens next).
 ---
 
 # Script & Storytelling
@@ -41,6 +41,10 @@ Output scripts in this labeled format. Under each block, add a short `[VISUAL: â
 - The runtime estimate from `runtime.py` (default 150 wpm for long form; use the creator's measured pace if known)
 - A short "what changed" list when revising an existing script
 - The last line is always the gate: **ship it, or change it?** Nothing gets voiced, rendered or published until the creator answers.
+
+## Horror and viewer-choice series
+
+For rules horror, "what would you do?" or choose-what-happens Shorts, do not use the explainer skeleton above. Follow [references/interactive-horror.md](references/interactive-horror.md): idea test, fixed threat rules, ending written first, and a two-way choice at the end of each part.
 
 ## Long-form YouTube (5â€“15 min)
 

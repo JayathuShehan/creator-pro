@@ -30,6 +30,15 @@ Build pages that look premium and memorable, not template-generic. Default stack
 - **Bento grids** for feature sections. Big expressive type for headlines (mix a heavy grotesk with an italic serif for contrast).
 - Make the brand world consistent across surfaces: same colors, fonts and tone as the social content (see world building in `content-strategy`).
 
+## Motion and polish rules (Apple-style)
+
+Apple publishes its design rules (the Human Interface Guidelines and its design talks), and they explain why a page "feels off":
+- **Respond instantly.** Every tap or hover shows feedback within a frame; never make the user wait to see that something happened.
+- **Interruptible motion.** The user can grab or reverse an animation mid-move; nothing locks input until it finishes.
+- **Motion follows the gesture:** things move from where they were touched, with spring physics rather than fixed-duration easing.
+- **Consistent spacing and a strict type scale.** Spacing on one grid, a handful of type sizes, clear hierarchy.
+When reviewing a finished page, name the problem with these rules (spacing, type size, motion) instead of "it feels off".
+
 ## Interactive "wow" effects (pick one)
 
 | Effect | How to build |

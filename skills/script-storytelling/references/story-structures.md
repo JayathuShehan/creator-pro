@@ -56,3 +56,17 @@ A proven faceless format: a 1–2 min 3D toon/Roblox-style animation narrated fi
 - **A mid-roll CTA as a throwaway line** ("And by the way, if you want to make videos like this, check my profile"), then straight back into the story.
 - **Twist ending that loops:** the thing was there the whole time ("It was in this video the whole time. Since the very first shot."), followed by a question to the viewer ("Did you see it before I did?"). This drives rewatches and comments.
 - **Captions:** one word at a time, centred, bold white/yellow with an outline.
+
+### Serious variant: world-rule mystery
+
+Same opening move, but played straight for suspense instead of jokes:
+1. **The world and its rules** in the first lines: how the place works, plus two sacred rules ("never enter the tower, never let the rings stop").
+2. **The anomaly:** one small thing behaves wrong ("the smallest ring was spinning the other way").
+3. **Investigation with a sidekick:** a named friend, a forbidden place, old clues (a blueprint, paintings that change over time) that reframe what the world is for.
+4. **Both rules break:** the thing everyone feared happens.
+5. **The reveal, as the last line:** the familiar landmark was something else all along ("that's not a tower"), ending on an image, not an explanation.
+Drop a throwaway CTA mid-story, as in the comic version.
+
+### How-it-works mystery (true mechanism)
+
+For explaining a real object or invention: open on the consequence in motion ("This ship is about to explode, and all it did was bend one tiny spike"), explain the mechanism step by step, ask the "but why build it like that?" question, answer it, then close on a historical twist. End with a line that loops the viewer back ("You watched the whole video, right? Now watch the camera").

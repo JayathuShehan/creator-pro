@@ -62,6 +62,7 @@ The skeleton stretches into chapters. These rules are what make a viewer finish:
 - **Modern story arc:** don't start at zero. Open at 70/100 intensity (drop them mid-story). Spike to 90 within 5–10 s with a contrast, contrarian statement or shocking stat. Then repeat peak → release → peak. Stack mini-climaxes instead of one big one. Before drafting, write an **intensity map**: one row per beat with its second mark and a 0–100 score. If any stretch over about 10 s stays under 70, or the biggest peak is a number the hook already gave away, fix the map first. A hook that spends the best number then rewinds into a chronological retelling is still the traditional arc. Hold back a bigger number or twist ("and that's not even the crazy part") and pay it off late.
 - **Re-hooks (the hourglass):** viewers have about 25 s of attention. A re-hook flips the hourglass. Name the interesting thing they're holding, then transition smoothly to a second interesting thing.
 - **Three loop types:** *hook loop* (opens curiosity in 0–5 s), *intensifier loop* (doubles the intrigue and pulls them through about 15 s), *re-hook loop* (reopens curiosity midway as interest fades).
+- **Open, hold, close:** every loop you open must close before the video ends. *Open* it with a question the viewer wants answered, *hold* it by giving real value while they wait, then *close* it by delivering the promised answer. A loop that never closes feels like a trick and costs trust on the next video.
 - **Anticipation loading:** open a question, then add tension (examples, proof, subplots) before the reveal. After the reveal, open the next loop.
 - **Addiction loop:** *stakes* (a character to root for, something at risk, urgency) → *big question* → *head fake* (they assume A, you reveal B) → *re-hook*.
 - **Double aha:** front-load two non-obvious insights (in the hook, lock-in zone, block 1 or block 2). Two light-bulb moments in 60 s earns a follow.
@@ -77,7 +78,7 @@ The skeleton stretches into chapters. These rules are what make a viewer finish:
 
 ## Making boring topics interesting
 
-- **Illusion of novelty:** *new reveal* (something changed) → *contrast framing* (vs the old belief) → *urgency* (a new study, a closing window) → *bullseye proof*.
+- **Illusion of novelty:** *new reveal* (something changed) → *contrast framing* (vs the old belief) → *urgency* (a new study, a closing window) → *bullseye proof*. The brain responds more to what feels new than to what's exciting, so a boring topic only needs a new angle. Worked example (taxes): reveal "the penalty that hurts most isn't for paying late" → contrast "you think the risk is not having the money; the bigger risk is not filing" → urgency "not filing costs 5% of what you owe every month" → proof from the primary source (the tax authority's own page), with the comparison number. Always check the proof against the original source.
 - **Story pyramid:** pick a broadly known topic tied to a pain → find a novel angle (a state change or new reveal) → present it with contrast framing → anchor it to the viewer's desire.
 - **Triad test:** is it Relevant (they care), Novel (new to them) and Interesting (stakes, pain or outcome)? All three need to be yes.
 

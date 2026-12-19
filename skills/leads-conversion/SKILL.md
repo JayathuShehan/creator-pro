@@ -40,6 +40,12 @@ People comment when the magnet solves a specific problem fast. Frame it as a **s
 - Use the **desire hook**: identity call-out + desire frame + proof anchor. Hand off to `hook-writing` for full hook work.
 - Use the **Story Diamond** (value, emotion, curiosity and proof transfers). Hand off to `script-storytelling`.
 - Use **broad-to-narrow**: broad hook, moderate explanation, narrow takeaway or CTA.
+- **Professional script structure** (doctors, lawyers, accountants, coaches, any service business):
+  1. **Pain hook:** a clear problem the core customer has, in the words they use when they think about it.
+  2. **Desired feeling:** how they'll feel once it's solved; quantify it or reference the kinds of clients you've helped.
+  3. **The mechanism:** name the method that bridges pain → outcome. This gap is what makes them curious.
+  4. **Explain how the mechanism works** on that pain.
+  5. **One CTA:** a lead magnet to learn more, or a call for personalised advice.
 
 ## Fandom funnel
 

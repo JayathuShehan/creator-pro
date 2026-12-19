@@ -1,4 +1,4 @@
-# Two faceless animated styles that perform
+# Faceless animated styles that perform
 
 Both can be drawn with code (see SKILL.md §5) and voiced with local TTS. Pick one per series and keep it consistent across episodes.
 
@@ -72,5 +72,21 @@ The same idea in the same tool looks cheap when it's only *described* and premiu
 Final check before delivery: run `ffprobe` (resolution, fps, duration, audio present, and audio length within one frame of the video), and `blackdetect` / `freezedetect` for accidental black or frozen spans. Never deliver a silent preview as the finished video.
 
 Check it with a peek sheet: frames at hit −0.15 s, +0.03 s and +0.25 s for each peak, plus the first and last frames side by side to check the loop.
+
+## C. Code-built 3D story shorts
+
+A real 3D scene written in code (for example three.js rendered frame by frame), so the camera can move through it. Build it in layers, checking each before the next: **shapes** (block out the scene) → **material** (clay or toy look) → **sun** (one key light and shadows) → **colour** (palette and grade) → **people** (simple characters with one clear silhouette each) → **air** (fog, particles, depth) → **camera** (moves timed to the voice's words).
+
+Pipeline, with the user approving each step:
+1. Pick a topic and offer 3–5 story ideas; for true stories, find and check the real story first.
+2. Write the script with a hook, a twist and characters the viewer recognises instantly.
+3. Cast the characters (one look sheet each) and keep them identical in every shot.
+4. Record the voice (ElevenLabs for finals, see `voice-over.md`), then build every shot and sync it to the words.
+5. Check every shot against the script before the render; regenerate any that drift.
+6. Prepare the title, thumbnail and description with `social-distribution`.
+
+Long-form version (5–20 min, e.g. stickman explainers): the same loop scaled up. Research → script → voice → one scene per sentence or idea (100+ scenes is normal) → consistency check on the character in every scene → title, description and chapters.
+
+For maths or physics explainers, Manim (Python) draws exact formula and graph animations.
 
 **Packaging the pipeline itself as a lead magnet:** the promo for this style is a classic comment-keyword funnel. Show the results first (views on a days-old channel), demo the 3 steps (open Claude, add the skill, give a script), then: "Want the skill? Comment AI and I'll DM you the link". See `leads-conversion`.

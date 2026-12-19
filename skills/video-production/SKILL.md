@@ -70,7 +70,8 @@ Useful explainer styles to offer:
 - **Exploded product view:** parts separate and label themselves
 - **Kinetic-word explainer:** a dark background with one accent color. Show 1–3 spoken words at a time, with the keyword in big bold or script type, and thin line icons. One metaphor diagram grows step by step and returns as a recap.
 - **Animated documentary:** flat cartoon characters in warm sets, cut with document, money and chart inserts. A true story is told faceless, and one prompt goes from script to finished video.
-- Recipes for both are in [references/animated-styles.md](references/animated-styles.md).
+- **3D story short:** a real 3D scene built in code (clay-look world, simple characters, a moving camera), told as a short story with a hook and a twist.
+- Recipes for these three are in [references/animated-styles.md](references/animated-styles.md).
 - **Talking-head overlays:** floating glass panels, a ticking checklist beside the speaker, a spotlight (darken the background), an editing-timeline playhead, orbiting thumbnails, match cuts on a locked word
 
 Process: style reference (ask for 1–3 images or a frame) → shot list with durations → build scene by scene → render a low-res preview contact sheet → fix → final render at 1080×1920 at 30 fps.

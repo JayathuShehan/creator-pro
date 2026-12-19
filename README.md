@@ -2,7 +2,7 @@
 
 A skill pack that turns Claude Code into a short-form content team. A **router** reads your request and sends it to the right specialist skill. It can also chain several skills for end-to-end jobs like "make me a reel about X".
 
-The skills were distilled from about 170 short-form creator tutorials and refined through real production work: animated 9:16 series with voice-over, sound effects and captions.
+The skills were distilled from about 185 short-form creator tutorials and refined through real production work: animated 9:16 series with voice-over, sound effects and captions.
 
 ## What's inside
 

@@ -1,6 +1,6 @@
 # Where each skill's knowledge came from
 
-These skills were distilled from about 170 short-form creator tutorials (transcribed locally with faster-whisper), plus hands-on production experience. The source videos and transcripts aren't included in this repo.
+These skills were distilled from about 185 short-form creator tutorials (transcribed locally with faster-whisper), plus hands-on production experience. The source videos and transcripts aren't included in this repo.
 
 | Skill | Main lessons drawn from |
 |---|---|

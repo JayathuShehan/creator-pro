@@ -55,6 +55,20 @@ Importance for reach, from highest: skip rate/watch time > shares > likes > save
 - Group comparisons need n ≥ 5 per group. Below that, call results "directional".
 - Visualize when helpful (bar charts by topic or format, scatter of hook type vs views). If the session has an artifact or dashboard tool, publish the report there.
 
+## Reading a new YouTube channel (under ~90 days)
+
+- **Use the lifetime window, not "last 28 days".** New channels grow in bursts while YouTube works out who they're for, so a 28-day window can land in a dip and look like decline. Judge the trend on lifetime totals (views, subscribers, impressions) before calling anything dead.
+- **Split CTR by traffic source.** Suggested (next to a video someone is already watching) is a cold room: a low CTR there is normal when your video doesn't match what they just watched. Browse (the home feed) is where curious viewers are. Compare each source to itself over time, not to a single channel-wide CTR.
+- **Expect a few videos to carry the channel.** It's normal for 2–3 videos to bring most of the views. The rest are the cost of finding them. Look for what the breakouts share (topic, hook, packaging) rather than averaging everything.
+- **Give a breakout room.** A video that's taking off needs time to earn its next test pool. Uploading on a rigid schedule can bury it under new uploads; space uploads out while one is climbing.
+- **Early CTR isn't a verdict.** Don't swap a thumbnail in the first hours because CTR looks low; YouTube may not have found the right audience yet. Change packaging only after a day or two of real impressions.
+- **A/B testing on small channels:** title or thumbnail tests split already-small traffic and can run for days while the weaker option gets shown. On small channels, prefer one strong version, and change it manually if it clearly fails.
+- **What moves the numbers:** packaging (title + thumbnail) and the script. Tags, upload rituals ("post it private first") and heavier editing don't fix a weak hook or a script that doesn't earn attention. After the click, satisfaction signals (keep watching, return, watch another video) decide reach, which is why some low-CTR videos still take off.
+
+## Testing a new niche
+
+Don't judge a niche on one video. Post a batch (for example 2 a day for 7 days, 14 videos), then ignore the best and the worst and judge the **middle**: if typical videos get traction, the niche works. One flop or one hit is noise.
+
 ## Report format
 
 1. **Headline:** the 1–3 biggest findings in plain words

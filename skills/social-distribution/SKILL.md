@@ -30,6 +30,13 @@ The title and thumbnail are one pairing. Writing them separately is why packagin
 - **Write 10, keep 2.** Put the titles in a temp file, one per line, and run `python3 scripts/titlecheck.py titles.txt --thumb "THREE WORDS"` from this skill's folder. Show the top 3 with their scores and the specific issue on each.
 - **Thumbnail brief for the winner:** the expression, the framing, the three words, and what the background does to hold contrast at feed size.
 - Never invent a number or result for a title. If one would help and you don't have it, ask.
+
+**YouTube upload settings to check every time:**
+- "Made for kids" stays **off** unless the video really is for children. It turns off comments and limits notifications and recommendations.
+- On every Short, set the **related video** link to a matching long video, so a Short that takes off sends viewers somewhere.
+- Check **automatic chapters** by hand; delete or fix random timestamps. Messy chapters make the video look low quality.
+- Write each description fresh. Copy-pasted descriptions, hashtags and upload defaults make a channel look templated, especially faceless ones.
+- Tags are a minor signal. Spend the time on the title, thumbnail and first line of the description instead.
 - End the package with the question: **ship it, or change it?**
 
 ## Workflow
